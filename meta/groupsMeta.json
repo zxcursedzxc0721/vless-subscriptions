@@ -3,7 +3,7 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 295
+    "count": 311
   },
   {
     "id": "euro",
@@ -15,19 +15,19 @@
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 133
+    "count": 142
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 60
+    "count": 63
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 100
+    "count": 104
   },
   {
     "id": "zz",
