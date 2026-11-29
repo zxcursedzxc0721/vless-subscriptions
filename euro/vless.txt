@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-11-29T19:00:46.068Z
+# Updated: 2026-11-29T20:00:46.693Z
 # Configs: 1
 
 vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@45.9.190.245:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&host=fortuna.masynbazar.ru&fp=firefox&type=xhttp&allowInsecure=0&sni=fortuna.masynbazar.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
