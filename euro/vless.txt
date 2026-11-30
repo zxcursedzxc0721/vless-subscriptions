@@ -1,7 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-11-30T16:00:50.905Z
+# Updated: 2026-11-30T17:00:47.970Z
 # Configs: 2
 
-vless://e15d36a7-18eb-4760-a62c-396e6c85286d@45.9.88.249:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=PEaIN8cPwqeNAPRI1tR0t-0AD4JJwhxHSoAh0SoVDB8&sid=fde291&sni=s3.yandex.net#0631 | 🇷🇺 Russia | 🏳️ SNI-Yandex | VLESS | TG: @YoutubeUnBlockRu
-vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@45.9.190.245:443?encryption=none&type=xhttp&mode=auto&path=%2F&security=tls&alpn=h2&fp=firefox&sni=fortuna.masynbazar.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://e15d36a7-18eb-4760-a62c-396e6c85286d@45.9.88.249:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=PEaIN8cPwqeNAPRI1tR0t-0AD4JJwhxHSoAh0SoVDB8&sid=fde291&sni=s3.yandex.net#0634 | 🇷🇺 Russia | 🏳️ SNI-Yandex | VLESS | TG: @YoutubeUnBlockRu
+vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@45.9.190.245:443?&security=tls&fp=chrome&sni=fortuna.masynbazar.ru&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
