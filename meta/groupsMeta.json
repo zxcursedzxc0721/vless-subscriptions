@@ -3,31 +3,31 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 655
+    "count": 644
   },
   {
     "id": "euro",
     "name": "EURO",
     "flag": "🏳️",
-    "count": 20
+    "count": 29
   },
   {
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 357
+    "count": 346
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 137
+    "count": 128
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 124
+    "count": 125
   },
   {
     "id": "zz",
@@ -57,7 +57,7 @@
     "id": "nl",
     "name": "Нидерланды",
     "flag": "🇳🇱",
-    "count": 12
+    "count": 14
   },
   {
     "id": "pl",
@@ -69,35 +69,47 @@
     "id": "de",
     "name": "Германия",
     "flag": "🇩🇪",
-    "count": 1
+    "count": 3
   },
   {
     "id": "us",
     "name": "США",
     "flag": "🇺🇸",
-    "count": 13
-  },
-  {
-    "id": "fi",
-    "name": "Финляндия",
-    "flag": "🇫🇮",
-    "count": 1
+    "count": 12
   },
   {
     "id": "gb",
     "name": "Великобритания",
     "flag": "🇬🇧",
-    "count": 1
+    "count": 2
   },
   {
     "id": "it",
     "name": "Италия",
     "flag": "🇮🇹",
+    "count": 3
+  },
+  {
+    "id": "es",
+    "name": "Испания",
+    "flag": "🇪🇸",
+    "count": 1
+  },
+  {
+    "id": "ee",
+    "name": "Эстония",
+    "flag": "🇪🇪",
+    "count": 1
+  },
+  {
+    "id": "fi",
+    "name": "Финляндия",
+    "flag": "🇫🇮",
     "count": 2
   },
   {
-    "id": "ve",
-    "name": "VE",
+    "id": "il",
+    "name": "IL",
     "flag": "🏳️",
     "count": 1
   }
