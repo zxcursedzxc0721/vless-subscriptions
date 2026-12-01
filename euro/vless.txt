@@ -1,8 +1,8 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-01T22:00:08.262Z
+# Updated: 2026-12-01T23:00:08.156Z
 # Configs: 3
 
 vless://f2a584cb-540e-4373-b3d6-44e3727d4682@45.8.98.88:443?encryption=none&flow=xtls-rprx-vision&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&security=reality&sid=e76f536369f582ce&sni=stats.vk-portal.net&type=tcp&fp=firefox#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BSNI-RU%5D%20stats.vk-portal.net
 vless://403eb770-0355-4406-be4a-4f73ffc83b71@45.8.98.88:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&security=reality&sid=e76f536369f582ce&sni=stats.vk-portal.net&type=tcp&fp=safari#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5BSNI-RU%5D%20stats.vk-portal.net
-vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@45.9.190.245:443?&security=tls&fp=chrome&sni=fortuna.masynbazar.ru&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@45.9.190.245:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&host=fortuna.masynbazar.ru&fp=chrome&type=xhttp&allowInsecure=0&sni=fortuna.masynbazar.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
