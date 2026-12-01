@@ -3,7 +3,7 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 616
+    "count": 655
   },
   {
     "id": "euro",
@@ -15,19 +15,19 @@
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 344
+    "count": 357
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 127
+    "count": 137
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 104
+    "count": 124
   },
   {
     "id": "zz",
@@ -75,18 +75,18 @@
     "id": "us",
     "name": "США",
     "flag": "🇺🇸",
-    "count": 14
-  },
-  {
-    "id": "gb",
-    "name": "Великобритания",
-    "flag": "🇬🇧",
-    "count": 1
+    "count": 13
   },
   {
     "id": "fi",
     "name": "Финляндия",
     "flag": "🇫🇮",
+    "count": 1
+  },
+  {
+    "id": "gb",
+    "name": "Великобритания",
+    "flag": "🇬🇧",
     "count": 1
   },
   {
