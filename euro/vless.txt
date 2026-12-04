@@ -1,7 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-04T22:00:33.580Z
+# Updated: 2026-12-04T23:00:33.828Z
 # Configs: 2
 
-vless://403eb770-0355-4406-be4a-4f73ffc83b71@45.8.98.88:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&sid=e76f536369f582ce&sni=stats.vk-portal.net#0994 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
-vless://f2a584cb-540e-4373-b3d6-44e3727d4682@45.8.98.88:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&sid=e76f536369f582ce&sni=stats.vk-portal.net#2351 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://403eb770-0355-4406-be4a-4f73ffc83b71@45.8.98.88:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&sid=e76f536369f582ce&sni=stats.vk-portal.net#1004 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://f2a584cb-540e-4373-b3d6-44e3727d4682@45.8.98.88:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&sid=e76f536369f582ce&sni=stats.vk-portal.net#2368 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
