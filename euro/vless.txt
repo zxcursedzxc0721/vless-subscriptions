@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-06T22:00:25.999Z
+# Updated: 2026-12-06T23:00:25.378Z
 # Configs: 1
 
-vless://3f78353e-28f9-48a8-b9bc-bcded1bec872@45.9.24.38:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=instrumentarii.cc&path=%2Fassets%2Fchunk%2FRK4XPke4GnPL&security=tls&sni=instrumentarii.cc&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2389
+vless://3f78353e-28f9-48a8-b9bc-bcded1bec872@45.9.24.38:443?type=ws&security=tls&fp=firefox&sni=instrumentarii.cc&host=instrumentarii.cc#0219 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
