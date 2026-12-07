@@ -1,7 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-07T20:00:57.298Z
+# Updated: 2026-12-07T21:00:57.274Z
 # Configs: 2
 
-vless://3f78353e-28f9-48a8-b9bc-bcded1bec872@45.9.24.38:443?type=ws&security=tls&fp=firefox&sni=instrumentarii.cc&host=instrumentarii.cc#0273 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?type=grpc&security=reality&fp=firefox&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3&sni=00a70eg.il1.safetunn.shop&serviceName=6b8f273de0a8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://3f78353e-28f9-48a8-b9bc-bcded1bec872@45.9.24.38:443?type=ws&security=tls&fp=firefox&sni=instrumentarii.cc&host=instrumentarii.cc#0274 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?flow=xtls-rprx-vision&fp=edge&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&security=reality&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
