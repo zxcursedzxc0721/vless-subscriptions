@@ -3,31 +3,31 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 371
+    "count": 398
   },
   {
     "id": "euro",
     "name": "EURO",
     "flag": "🏳️",
-    "count": 19
+    "count": 21
   },
   {
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 193
+    "count": 204
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 76
+    "count": 87
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 55
+    "count": 64
   },
   {
     "id": "zz",
@@ -45,7 +45,7 @@
     "id": "ch",
     "name": "Швейцария",
     "flag": "🇨🇭",
-    "count": 1
+    "count": 2
   },
   {
     "id": "fr",
@@ -57,7 +57,7 @@
     "id": "nl",
     "name": "Нидерланды",
     "flag": "🇳🇱",
-    "count": 6
+    "count": 7
   },
   {
     "id": "pl",
@@ -75,19 +75,7 @@
     "id": "us",
     "name": "США",
     "flag": "🇺🇸",
-    "count": 12
-  },
-  {
-    "id": "md",
-    "name": "MD",
-    "flag": "🏳️",
-    "count": 1
-  },
-  {
-    "id": "dk",
-    "name": "Дания",
-    "flag": "🇩🇰",
-    "count": 1
+    "count": 10
   },
   {
     "id": "gb",
@@ -102,27 +90,15 @@
     "count": 1
   },
   {
-    "id": "sg",
-    "name": "Сингапур",
-    "flag": "🇸🇬",
-    "count": 1
+    "id": "fi",
+    "name": "Финляндия",
+    "flag": "🇫🇮",
+    "count": 3
   },
   {
-    "id": "jp",
-    "name": "Япония",
-    "flag": "🇯🇵",
-    "count": 2
-  },
-  {
-    "id": "ne",
-    "name": "NE",
-    "flag": "🏳️",
-    "count": 1
-  },
-  {
-    "id": "cy",
-    "name": "CY",
-    "flag": "🏳️",
+    "id": "no",
+    "name": "Норвегия",
+    "flag": "🇳🇴",
     "count": 1
   },
   {
@@ -132,10 +108,10 @@
     "count": 2
   },
   {
-    "id": "fi",
-    "name": "Финляндия",
-    "flag": "🇫🇮",
-    "count": 3
+    "id": "jp",
+    "name": "Япония",
+    "flag": "🇯🇵",
+    "count": 1
   },
   {
     "id": "tr",
