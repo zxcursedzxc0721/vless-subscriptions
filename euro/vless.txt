@@ -1,8 +1,8 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-08T10:00:57.895Z
+# Updated: 2026-12-08T11:00:57.362Z
 # Configs: 3
 
-vless://9e9fed37-5b34-4513-b914-a7ab59676a70@45.8.228.109:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SfpCUGqBWfg2G4rReZ85g4LIpQg8jUnIn7t1_X_hixg&security=reality&sid=e39389a00c9e2a2f&sni=hhcdn.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2322
-vless://c9acef06-a282-4e9f-a0f7-9df622a92f02@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2391
+vless://9e9fed37-5b34-4513-b914-a7ab59676a70@45.8.228.109:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SfpCUGqBWfg2G4rReZ85g4LIpQg8jUnIn7t1_X_hixg&security=reality&sid=e39389a00c9e2a2f&sni=hhcdn.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2319
+vless://c9acef06-a282-4e9f-a0f7-9df622a92f02@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2379
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&security=reality&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
