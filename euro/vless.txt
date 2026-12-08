@@ -1,7 +1,10 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-07T23:00:56.785Z
-# Configs: 2
+# Updated: 2026-12-08T00:00:44.570Z
+# Configs: 5
 
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%E2%80%94%20%2316
+vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7%20France%20%E2%80%94%20%2330
+vless://09cebed6-106d-49a9-8bbf-a27e0fcebd56@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2372
 vless://3f78353e-28f9-48a8-b9bc-bcded1bec872@45.9.24.38:443?type=ws&security=tls&fp=firefox&sni=instrumentarii.cc&host=instrumentarii.cc#0282 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?flow=xtls-rprx-vision&fp=edge&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&security=reality&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
