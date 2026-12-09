@@ -1,8 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-09T11:00:57.953Z
-# Configs: 3
+# Updated: 2026-12-09T12:00:50.896Z
+# Configs: 2
 
-vless://4c77835c-9891-424d-b5a4-366903f719a9@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2377
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.75:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.80:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
