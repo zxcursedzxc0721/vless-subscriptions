@@ -1,7 +1,8 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-10T22:00:50.686Z
-# Configs: 2
+# Updated: 2026-12-10T23:00:50.952Z
+# Configs: 3
 
-vless://a2e21bc6-e8c2-4308-abdf-9320ab73f9b2@45.8.228.220:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&sni=ruvds.q1t.fun#0294 | 🇷🇺 Russia | 🏳️ CIDR-MTFinance | VLESS | TG: @YoutubeUnBlockRu
-vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@45.8.98.30:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d&sni=stats.vk-portal.net#3405 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://25d4e59d-453d-4e39-b4d8-0aa5f2d10ba7@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2357
+vless://a2e21bc6-e8c2-4308-abdf-9320ab73f9b2@45.8.228.220:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&sni=ruvds.q1t.fun#0297 | 🇷🇺 Russia | 🏳️ CIDR-MTFinance | VLESS | TG: @YoutubeUnBlockRu
+vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@45.8.98.30:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d&sni=stats.vk-portal.net#3458 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
