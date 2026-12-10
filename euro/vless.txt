@@ -1,9 +1,9 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-10T14:00:51.866Z
+# Updated: 2026-12-10T15:00:51.529Z
 # Configs: 4
 
 vless://a2e21bc6-e8c2-4308-abdf-9320ab73f9b2@45.8.228.220:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&sni=ruvds.q1t.fun#0231 | 🇷🇺 Russia | 🏳️ CIDR-MTFinance | VLESS | TG: @YoutubeUnBlockRu
-vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@45.8.98.30:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d&sni=stats.vk-portal.net#2760 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@45.8.98.30:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d&sni=stats.vk-portal.net#2780 | 🇰🇿 Kazakhstan | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.75:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.80:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
