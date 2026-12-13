@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Domain
-# Updated: 2026-12-13T18:00:11.714Z
+# Updated: 2026-12-13T19:00:11.507Z
 # Configs: 94
 
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D%20VK
