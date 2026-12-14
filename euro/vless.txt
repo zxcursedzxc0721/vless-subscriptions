@@ -1,6 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-14T22:00:11.250Z
-# Configs: 1
+# Updated: 2026-12-14T23:00:11.057Z
+# Configs: 2
 
-vless://c5884272-49ac-4e6c-913e-5983ad6e5e76@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fplayer%2Fevents%2F037668602ef9%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2333
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@45.9.24.170:443?alpn=http%2F1.1&encryption=none&host=45.9.24.170&path=%2Fplayer%2Fevents%2F57b3c10f1343%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20VK%20%E2%80%94%20%2320
+vless://c5884272-49ac-4e6c-913e-5983ad6e5e76@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fplayer%2Fevents%2F037668602ef9%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
