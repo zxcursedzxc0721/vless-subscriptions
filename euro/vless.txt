@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-14T21:00:11.104Z
+# Updated: 2026-12-14T22:00:11.250Z
 # Configs: 1
 
 vless://c5884272-49ac-4e6c-913e-5983ad6e5e76@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fplayer%2Fevents%2F037668602ef9%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2333
