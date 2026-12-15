@@ -15,19 +15,19 @@
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 247
+    "count": 248
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 109
+    "count": 111
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 125
+    "count": 122
   },
   {
     "id": "zz",
