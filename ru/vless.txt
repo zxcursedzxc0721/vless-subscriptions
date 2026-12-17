@@ -1,7 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: RU
-# Updated: 2026-12-17T03:00:12.935Z
-# Configs: 234
+# Updated: 2026-12-17T04:00:12.827Z
+# Configs: 235
 
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=%2Fv%2F7zpgq7humsv6y&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20VK%20%E2%80%94%20%231
 vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?encryption=none&fp=ios&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20VK%20%E2%80%94%20%232
@@ -24,7 +24,9 @@ vless://1c19279c-0684-478c-8523-c2bb208a170e@185.86.145.254:36443?encryption=non
 vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2352
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=raw#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%94%20%2358
 vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@81.94.148.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&security=reality&sid=4d3068f7578dd33d&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2317
-vless://1b20c58a-401c-40f6-8349-004acf4cc94f@87.228.101.46:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=ne-edge20.kot-game.club&type=raw#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2345
+vless://000d3e3c-52b0-4da0-814b-d85f3e93eea3@95.129.236.24:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2Ff86944d73b8610f196304d9aaacb9a55&security=tls&sni=metrics.static.re-all.app&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2319
+vless://50957a74-9a09-472a-bb65-44a15e25c7e6@89.208.84.48:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE&security=reality&sid=d9acffe686dcc63c&sni=fi.plenka-archive.com&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%E2%80%94%20%2325
+vless://acd3682c-fb7c-442a-a655-13bd95822617@91.219.227.73:443?encryption=none&fp=firefox&mode=gun&pbk=ivQVEL5nU-6ZZrekMhsmKFG1ele7ULil9FnC_295Kwk&security=reality&serviceName=grpc&sid=6e31e45326bc1fb0&sni=pl-s1.balalayka-proxy.com&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2352
 vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055/?type=xhttp&encryption=none&flow=&sni=yandex.ru&security=reality&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20%F0%9F%87%AB%F0%9F%87%B7%20%5BSNI-RU%5D%20yandex.ru
 vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=random#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D
 vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?type=ws&path=/v1#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D
@@ -236,4 +238,3 @@ vless://a5893c8b-28a2-4947-9a1c-708db25506c3@185.229.9.240:443?encryption=none&f
 vless://c3db7657-88ce-42a6-b998-1e0364b277ac@37.18.14.145:4510?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hkvjyE8WMKHvdGfMta7PAIGz6HAv2WiXvWvAQmsE_DM&security=reality&sid=2d0c188798bae174&sni=9c99da.usecache.net&type=raw#%F0%9F%87%B5%F0%9F%87%B1Обходы - TG: AirLinkVPNBot |0093|
 vless://9cfb9099-439f-4bd2-87d3-54e67269fdc3@188.225.77.254:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=rJ-fFNYXh7WW9LuYe1N71fh7nAEe5i09Pi5ZDSDlH1s&security=reality&sid=4951a2313524dd8f&sni=io.ozone.ru&type=raw#%F0%9F%87%B8%F0%9F%87%AAОбходы - TG: AirLinkVPNBot |0101|
 vless://66217279-de40-4b62-b2bb-9c33b8fb7a01@37.18.14.145:7445?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=S_s3FVodJIep88KnIgT0cZLUMB2tAJHTJEn0o-J03G8&security=reality&sid=283f4b51fbe39ad9&sni=passport.yandex.ru&type=raw#%F0%9F%87%BA%F0%9F%87%B8Обходы - TG: AirLinkVPNBot |0102|
-vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
