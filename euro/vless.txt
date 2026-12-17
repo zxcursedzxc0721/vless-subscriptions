@@ -1,8 +1,9 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-17T07:00:13.981Z
-# Configs: 3
+# Updated: 2026-12-17T08:00:13.630Z
+# Configs: 4
 
-vless://6e224495-73dc-4488-8f0c-9931c8d8ff25@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2344
+vless://6e224495-73dc-4488-8f0c-9931c8d8ff25@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2353
+vless://0f37e7d8-7130-43f8-836c-700207a5b60c@45.8.228.33:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=t4DHTUQR4sbRHKO46MyLIOdR2Q-jOVCeEaGK0q5mhjc&security=reality&sid=c022b41fd9b6d5cb&sni=wl.ruvds.selfsteal.com&type=raw#%F0%9F%87%B7%F0%9F%87%B8%20Serbia%20%E2%80%94%20%2348
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://ea773469-7fe9-42fb-9373-a4587bcd29ed@45.8.147.155:443?flow=xtls-rprx-vision&security=reality&sni=www.asus.com&fp=chrome&pbk=jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA&sid=66b0cc1f14a27ff9&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%A6%20Bosnia%20and%20Herzegovina%20%7C%20TG%3A%20%40HardVpn_robot
