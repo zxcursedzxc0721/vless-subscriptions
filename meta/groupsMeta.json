@@ -3,31 +3,31 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 355
+    "count": 342
   },
   {
     "id": "euro",
     "name": "EURO",
     "flag": "🏳️",
-    "count": 21
+    "count": 19
   },
   {
     "id": "ru",
     "name": "Россия",
     "flag": "🇷🇺",
-    "count": 184
+    "count": 178
   },
   {
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 77
+    "count": 78
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 47
+    "count": 38
   },
   {
     "id": "zz",
@@ -57,7 +57,7 @@
     "id": "nl",
     "name": "Нидерланды",
     "flag": "🇳🇱",
-    "count": 12
+    "count": 8
   },
   {
     "id": "pl",
@@ -69,11 +69,17 @@
     "id": "us",
     "name": "США",
     "flag": "🇺🇸",
-    "count": 14
+    "count": 16
   },
   {
     "id": "il",
     "name": "IL",
+    "flag": "🏳️",
+    "count": 1
+  },
+  {
+    "id": "za",
+    "name": "ZA",
     "flag": "🏳️",
     "count": 1
   },
@@ -87,7 +93,7 @@
     "id": "de",
     "name": "Германия",
     "flag": "🇩🇪",
-    "count": 2
+    "count": 4
   },
   {
     "id": "jp",
@@ -106,11 +112,5 @@
     "name": "Гонконг",
     "flag": "🇭🇰",
     "count": 2
-  },
-  {
-    "id": "za",
-    "name": "ZA",
-    "flag": "🏳️",
-    "count": 1
   }
 ]
