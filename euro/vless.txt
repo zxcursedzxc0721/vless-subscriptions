@@ -1,10 +1,10 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-18T15:00:20.734Z
+# Updated: 2026-12-18T16:00:16.723Z
 # Configs: 5
 
-vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#1306 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
-vless://6e224495-73dc-4488-8f0c-9931c8d8ff25@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170#1310 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
+vless://d7bf61ac-7bef-452e-9359-c09cb53a25a4@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#0297 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
+vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#1315 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
+vless://6e224495-73dc-4488-8f0c-9931c8d8ff25@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170#1319 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://d7bf61ac-7bef-452e-9359-c09cb53a25a4@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ea773469-7fe9-42fb-9373-a4587bcd29ed@45.8.147.155:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.asus.com&pbk=jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA&sid=66b0cc1f14a27ff9&fp=firefox#%F0%9F%87%A7%F0%9F%87%A6%20Bosnia%20and%20Herzegovina%20%7C%20TG%3A%20%40HardVpn_robot
