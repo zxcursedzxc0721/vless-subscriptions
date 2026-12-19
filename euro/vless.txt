@@ -1,9 +1,9 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-19T08:00:17.204Z
+# Updated: 2026-12-19T09:00:17.308Z
 # Configs: 6
 
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2352
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2350
 vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#0717 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
 vless://60de66e0-c6e2-486a-9201-77e377a2818b@45.9.24.11:443?type=ws&security=tls&fp=firefox&sni=rpc.vostok-erp.com&host=rpc.vostok-erp.com#0770 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
 vless://d7bf61ac-7bef-452e-9359-c09cb53a25a4@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#0966 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
