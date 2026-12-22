@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-22T22:00:17.394Z
+# Updated: 2026-12-22T23:00:12.124Z
 # Configs: 1
 
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#0332 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?type=ws&security=tls&fp=firefox&sni=45.9.24.170&host=45.9.24.170#0336 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu
