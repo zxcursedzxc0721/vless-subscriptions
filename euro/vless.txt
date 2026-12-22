@@ -1,6 +1,7 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-22T11:00:15.942Z
-# Configs: 1
+# Updated: 2026-12-22T12:00:16.967Z
+# Configs: 2
 
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2362
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2352
+vless://e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e@45.9.14.149:443?type=grpc&security=reality&sni=usa28.tcpnet.fun&pbk=Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw&sid=d9a5ad41&serviceName=grpc&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
