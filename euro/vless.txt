@@ -1,7 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-22T06:00:13.236Z
-# Configs: 2
+# Updated: 2026-12-22T07:00:15.291Z
+# Configs: 1
 
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2362
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2358
