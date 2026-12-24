@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: Europe
-# Updated: 2026-12-24T17:00:13.924Z
+# Updated: 2026-12-24T18:00:18.818Z
 # Configs: 1
 
 vless://878057ee-3f14-4f7d-b2b3-8ae0ed0aa7d5@45.9.15.147:443?type=raw&security=reality&sni=coveo.com&pbk=nLOeovK8Ilo6HWzKJuN8Pn5K2_biapRvL-Fyd7lQ3Sc&sid=5a7c6722&spx=%2F&fp=android#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%7C%20%5B%2ACIDR%5D
