@@ -3,7 +3,7 @@
     "id": "all",
     "name": "ALL",
     "flag": "🏳️",
-    "count": 263
+    "count": 264
   },
   {
     "id": "ru",
@@ -15,7 +15,7 @@
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 37
+    "count": 38
   },
   {
     "id": "unknown",
