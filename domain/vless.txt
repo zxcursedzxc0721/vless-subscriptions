@@ -1,9 +1,13 @@
 # VLESS Whitelist Subscription
 # Country: Domain
-# Updated: 2026-12-26T03:00:12.235Z
-# Configs: 38
+# Updated: 2026-12-26T04:00:14.420Z
+# Configs: 42
 
-vless://7a84171f-d290-4243-a78a-56b805f01fb8@volnagrid.top:443?type=grpc&security=tls&sni=volnagrid.top&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=android#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20%5B%2ACIDR%5D
+vless://7a84171f-d290-4243-a78a-56b805f01fb8@volnagrid.top:443?type=grpc&security=tls&sni=volnagrid.top&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=chrome#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
+vless://7a84171f-d290-4243-a78a-56b805f01fb8@loirepoint.top:443?type=tcp&security=reality&sni=loirepoint.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=android#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D
+vless://7a84171f-d290-4243-a78a-56b805f01fb8@visladata.top:443?type=tcp&security=reality&sni=vistulamesh.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&flow=xtls-rprx-vision&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://1b451e16-540b-48f5-9c1b-68535bad068b@sub-edge-02-1g.whitenw.net:20001?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=Nm9CbPW-VXmcLPmEK3rUPTj3NDZI-P6IjBJX48ttlC8&type=tcp&sni=api-maps.yandex.ru&sid=1e3628c4005d9149&fp=android#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://98f12cc3-a513-415a-a3f1-6627f3d9c4e3@sub-edge-08-1g.xrent.cloud:10488?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK
 vless://xxxxxxxxxx1@localhost:444?type=tcp&security=reality&pbk=1111111111111111111111111111111111111111111&fp=chrome&sni=xx.xx&sid=26a70553&spx=%2F&flow=xtls-rprx-vision#0000 | TG: @YoutubeUnBlockRu
 vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@cdn.bz-trip.site:443?type=xhttp&security=tls&fp=firefox&sni=cdn.bz-trip.site&path=/api/v4/media/session/poll&host=cdn.bz-trip.site&mode=packet-up&extra={"xmux":{"cMaxReuseTimes":"128-256","maxConcurrency":"8-16","hKeepAlivePeriod":30,"hMaxRequestTimes":"600-1000","hMaxReusableSecs":"1800-3600"},"seqKey":"offset","headers":{"Accept":"application/vnd.api+json, application/json, text/plain, */*","Pragma":"no-cache","Cache-Control":"no-cache","Accept-Language":"ru-RU,ru&q=0.9,en-US&q=0.8,en&q=0.7"},"sessionKey":"media_sid","xPaddingKey":"q","seqPlacement":"query","uplinkDataKey":"X-Playback-Token","xPaddingBytes":"48-320","xPaddingMethod":"tokenish","sessionPlacement":"path","uplinkHTTPMethod":"GET","xPaddingObfsMode":true,"xPaddingPlacement":"query","scMaxBufferedPosts":64,"scMaxEachPostBytes":"1536-6144","uplinkDataPlacement":"header","scMinPostsIntervalMs":"10-30","serverMaxHeaderBytes":32768}#0173 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&security=tls&fp=chrome&sni=cdn.playremote.stream&host=cdn.playremote.stream#0215 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu
