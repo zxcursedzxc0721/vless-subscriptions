@@ -1,6 +1,6 @@
 # VLESS Whitelist Subscription
 # Country: RU
-# Updated: 2026-12-26T17:00:16.861Z
+# Updated: 2026-12-26T18:00:13.723Z
 # Configs: 119
 
 vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%E2%80%94%20%231
