@@ -15,13 +15,13 @@
     "id": "domain",
     "name": "Домен",
     "flag": "🌐",
-    "count": 36
+    "count": 37
   },
   {
     "id": "unknown",
     "name": "Неизвестно",
     "flag": "❓",
-    "count": 108
+    "count": 107
   },
   {
     "id": "zz",
